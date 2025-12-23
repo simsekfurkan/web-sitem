@@ -1,0 +1,201 @@
+﻿@page "/hakkimizda"
+@{
+    Layout = "_RevizeLayout";
+    ViewData["Title"] = "Hakkımızda";
+}
+
+@* Hero Section - Full Width Matching Index.cshtml *@
+<section class="relative w-full mb-16 lg:mb-24">
+    <div class="hero-wrapper relative w-full h-[500px] lg:h-[600px] overflow-hidden border-b border-slate-200 dark:border-white/5 bg-slate-900">
+         @* Particles Container *@
+        <div id="particles-js-about" class="absolute inset-0 z-20 pointer-events-none mix-blend-screen"></div>
+        
+        <div class="hero-slide active h-full w-full absolute inset-0 flex items-center justify-center text-center px-4">
+             <div class="hero-bg absolute inset-0 bg-cover bg-center z-0" style="background-image: linear-gradient(135deg, rgba(10,16,32,0.85), rgba(13,31,74,0.75)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuB4BxSQIjGFh2RQEJtgyrsKNHds9bbNJLn7oMJPln7z95LvbphyoLjD0rOsZnlk4KqMucH3EzEqY3IH4Z1MFH8sm8W0GHOvR-vQ4uF6BWp7SiiY7yUJianh9SO-Yr-cK9Mwrx7OUIamCCWw5ci3QPVeJX2riQ22aCd5IVu0H6UsmQlJ4127Xb5ddpmWcAvnCtE97IOF-aa8VM2dxRKLXBUoi_EZB3pct-EHJj299-ozz_JIqxVQb8QpbqiIvNGMgAW04cUHj7WVmm_j');"></div>
+             <div class="hero-content relative z-10 max-w-5xl mx-auto space-y-6 md:space-y-8">
+                <span class="inline-block py-1.5 px-4 rounded-full bg-blue-500/20 text-blue-200 text-xs md:text-sm font-bold tracking-wider uppercase backdrop-blur-sm border border-blue-500/30">Hakkımızda</span>
+                <h1 class="text-4xl sm:text-5xl md:text-7xl font-black text-white leading-[1.1] tracking-tight">Verinin Gücünü<br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400 animate-text-shimmer">Geleceğe Taşıyoruz</span></h1>
+                <p class="text-slate-300 text-lg md:text-2xl font-medium max-w-3xl mx-auto leading-relaxed">Büyük veri, ETL süreçleri ve veri mühendisliğindeki derin uzmanlığımızla işinizi dönüştürüyoruz.</p>
+             </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <script>
+        // Init particles for this page if library is loaded (it is in Layout usually or Index)
+        // We might need to ensure particles.js is loaded in Layout or here. 
+        // Assuming it is available since it worked on Index.
+        if(window.particlesJS) {
+            particlesJS('particles-js-about', {
+              "particles": {
+                "number": { "value": 30, "density": { "enable": true, "value_area": 800 } },
+                "color": { "value": "#ffffff" },
+                "shape": { "type": "circle" },
+                "opacity": { "value": 0.2, "random": false },
+                "size": { "value": 2, "random": false },
+                "line_linked": { "enable": true, "distance": 150, "color": "#ffffff", "opacity": 0.1, "width": 1 },
+                "move": { "enable": true, "speed": 0.4, "direction": "right", "random": false, "straight": false, "out_mode": "out", "bounce": false }
+              },
+              "interactivity": {
+                "detect_on": "canvas",
+                "events": { "onhover": { "enable": false }, "onclick": { "enable": false }, "resize": true }
+              },
+              "retina_detect": true
+            });
+        }
+    </script>
+}
+
+    <div class="mx-auto max-w-7xl px-4 flex flex-col gap-24 py-16 md:py-24">
+        
+        <!-- Values Section -->
+        <section class="text-center space-y-16">
+            <div class="max-w-3xl mx-auto space-y-6">
+                <h2 class="text-3xl md:text-5xl font-black text-slate-900 dark:text-white tracking-[-0.033em]">Temel Değerlerimiz</h2>
+                <p class="text-slate-600 dark:text-slate-400 text-lg md:text-xl leading-relaxed">Şirket olarak misyonumuz, vizyonumuz ve değerlerimizle sektöre yön veriyor, her adımda mükemmelliği hedefliyoruz.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Mission -->
+                <div class="group relative p-8 rounded-[2rem] bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-blue-500/30 dark:hover:border-blue-500/30 transition-all duration-300 hover:shadow-2xl hover:shadow-blue-500/10 hover:-translate-y-1 overflow-hidden text-left">
+                    <div class="absolute inset-0 bg-gradient-to-br from-blue-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative z-10 flex flex-col items-start gap-6">
+                        <div class="w-16 h-16 rounded-2xl bg-blue-500 text-white flex items-center justify-center shadow-lg shadow-blue-500/30 group-hover:scale-110 transition-transform duration-300">
+                            <span class="material-symbols-outlined text-4xl">rocket_launch</span>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-3 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">Misyonumuz</h3>
+                            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">Müşterilerimize en yenilikçi veri çözümlerini sunarak onların veri potansiyelini en üst düzeye çıkarmak ve sürdürülebilir büyüme sağlamak.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vision -->
+                 <div class="group relative p-8 rounded-[2rem] bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-purple-500/30 dark:hover:border-purple-500/30 transition-all duration-300 hover:shadow-2xl hover:shadow-purple-500/10 hover:-translate-y-1 overflow-hidden text-left">
+                    <div class="absolute inset-0 bg-gradient-to-br from-purple-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                     <div class="relative z-10 flex flex-col items-start gap-6">
+                        <div class="w-16 h-16 rounded-2xl bg-purple-500 text-white flex items-center justify-center shadow-lg shadow-purple-500/30 group-hover:scale-110 transition-transform duration-300">
+                            <span class="material-symbols-outlined text-4xl">visibility</span>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-3 group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors">Vizyonumuz</h3>
+                            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">Veri mühendisliği alanında küresel bir lider olmak, teknolojinin sınırlarını zorlamak ve geleceğin dijital dünyasına yön vermek.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Values -->
+                 <div class="group relative p-8 rounded-[2rem] bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-emerald-500/30 dark:hover:border-emerald-500/30 transition-all duration-300 hover:shadow-2xl hover:shadow-emerald-500/10 hover:-translate-y-1 overflow-hidden text-left">
+                    <div class="absolute inset-0 bg-gradient-to-br from-emerald-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative z-10 flex flex-col items-start gap-6">
+                        <div class="w-16 h-16 rounded-2xl bg-emerald-500 text-white flex items-center justify-center shadow-lg shadow-emerald-500/30 group-hover:scale-110 transition-transform duration-300">
+                            <span class="material-symbols-outlined text-4xl">favorite</span>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-3 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors">Değerlerimiz</h3>
+                            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">Açık kaynak felsefesine bağlılık, şeffaflık, sürekli gelişim ve müşteri odaklılık ile her projede mükemmelliği hedefliyoruz.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Expertise Grid -->
+        <section class="space-y-12">
+             <div class="text-center max-w-3xl mx-auto px-4 space-y-4">
+                <h2 class="text-3xl md:text-5xl font-black text-slate-900 dark:text-white tracking-[-0.033em]">Teknolojide Derinlemesine Uzmanlık</h2>
+                <p class="text-slate-600 dark:text-slate-400 text-lg md:text-xl leading-relaxed">Veri dünyasının en güçlü araçları ve platformları konusundaki yetkinliğimizle projelerinize değer katıyoruz.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="group relative p-6 rounded-[2rem] bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-primary/30 dark:hover:border-primary/30 transition-all duration-300 hover:shadow-2xl hover:shadow-primary/10 hover:-translate-y-1 overflow-hidden">
+                     <div class="absolute inset-0 bg-gradient-to-t from-slate-900/5 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                     <div class="relative z-10">
+                        <div class="aspect-video w-full rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800 mb-6 shadow-md">
+                             <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBDjX_Sqek_ytqXp2E7msCsPLZrrNYP_RtIpKBQJKi7BuW3GR0A8q1jDiWTLx_WzXUwnYRE2qgn63944o-kWFNOPYTw5U1bTVwHJmQeetWvECLnHsBmyGAqbhv4kYOXWx8kdj9QC8Psqmh0w3P4FCW-chjA7vuQco8P_5jsj10T2HCNN2kFZjk8wSvHQ-huUNORbygCLMHSJPajBlxbC-OL9EvRbR8Na0VmNz0VOwXjG4G7aR-3r_QSifC1EfaQyChnvPlVm9QxCYch');"></div>
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-primary transition-colors">Data Engineering</h3>
+                        <p class="text-slate-600 dark:text-slate-400 leading-relaxed">Büyük veri mimarileri ve altyapı kurulumu.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="group relative p-6 rounded-[2rem] bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-primary/30 dark:hover:border-primary/30 transition-all duration-300 hover:shadow-2xl hover:shadow-primary/10 hover:-translate-y-1 overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/5 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative z-10">
+                        <div class="aspect-video w-full rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800 mb-6 shadow-md">
+                             <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCWE0A8fAsCGoEQnwR2Rxua10ZM6rs9ddibTcDUKUqqmiKHoa0QBgEE0EkfT_lZAR35eVkVZnPD8S9MBxhqSvdZk8iF1IXFFUOkFzIMJ_iYjxMu96eATfWI1wzSKjyqfm7eMPn9yr03Wy-MQHdWho90BsSIG4SN5MgvYxSWQVCYuWyHbEVVzcKPwFv4oh5ZgE1fV1wF3O8N5OLdD-GhYKyPmTijE_UWZwfX_oah-Q9nsuLg9IWCo4hVawZOEdq-oVuF1F2-NQCXepi9');"></div>
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-primary transition-colors">ETL Süreçleri</h3>
+                        <p class="text-slate-600 dark:text-slate-400 leading-relaxed">Veri entegrasyonu ve dönüşüm süreçleri.</p>
+                    </div>
+                </div>
+
+                 <!-- Card 3 -->
+                <div class="group relative p-6 rounded-[2rem] bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-primary/30 dark:hover:border-primary/30 transition-all duration-300 hover:shadow-2xl hover:shadow-primary/10 hover:-translate-y-1 overflow-hidden">
+                     <div class="absolute inset-0 bg-gradient-to-t from-slate-900/5 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative z-10">
+                        <div class="aspect-video w-full rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800 mb-6 shadow-md">
+                             <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBSSiZA4DbslrhREWAnpuFXA-OdptBeCxqpKnorV9yAeedubn3J-qfBw2tK8H7aRtYU2mgErrslFRe-dVKuuEh4Z0OYlL2oXogkzo1MOnDeJYQTbyao45SeZt_d25R2Ox98Iit7R3Xu1v17R72zhT35l0tWPoHgv3zQq7eJQ7xr5gWeHCMdSb7E1WPjwavxXk9uCIR8DdrQiMBk35p2LMQM4YCIVtBJyTZu30Z99F_oupvx9emUdPNpgQczz-O27FBS2XzZxBtS2ePW');"></div>
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-primary transition-colors">Apache Kafka</h3>
+                        <p class="text-slate-600 dark:text-slate-400 leading-relaxed">Gerçek zamanlı veri akışı platformları.</p>
+                    </div>
+                </div>
+                
+                 <!-- Card 4 -->
+                <div class="group relative p-6 rounded-[2rem] bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-primary/30 dark:hover:border-primary/30 transition-all duration-300 hover:shadow-2xl hover:shadow-primary/10 hover:-translate-y-1 overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/5 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                     <div class="relative z-10">
+                        <div class="aspect-video w-full rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800 mb-6 shadow-md">
+                             <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCSxJFK7GUteuUl6yBHnpCmSxPyXbmBJT7-TU3D7wIjS500ifVNf82OlNReWy_a0YB82fZuEx8ZQc7sMgLwLSzzywCsIaepHrephSjwKyv0h48QB90ih38_dEzpBox871vww0QmIi3j4d_HNw53c1_MVodt-Pug-to8c8sEkfe_G8pU9S178g1c_Z6_PQD_E5RWRB2p-mVKs35eJaq0a0qCH-jJn1JXGCHLRVFstf8jk1vngvm6aAQ4IOZwVxStBcE3FNTm9yzAhQPa');"></div>
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-primary transition-colors">Apache Airflow</h3>
+                        <p class="text-slate-600 dark:text-slate-400 leading-relaxed">İş akışı otomasyonu ve yönetimi.</p>
+                    </div>
+                </div>
+                 <!-- Card 5 -->
+                <div class="group relative p-6 rounded-[2rem] bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-primary/30 dark:hover:border-primary/30 transition-all duration-300 hover:shadow-2xl hover:shadow-primary/10 hover:-translate-y-1 overflow-hidden">
+                     <div class="absolute inset-0 bg-gradient-to-t from-slate-900/5 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                     <div class="relative z-10">
+                        <div class="aspect-video w-full rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800 mb-6 shadow-md">
+                             <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDLM41VQeFOjoFmvsz57Imzfxyx21sBk54eF-JGmUdi8T_a-yrYf7oetAMWQIYLLBsffpS4dzKLYRaV4c80i_jSqh0dLS_c_x5_Ov_hVAjELolgYlHK6snLGdrwkTFMH4Xi5DriQRj4xM5jB03dkVrptFJUNPQ9aC9Lc-Ve60B3nrZS6NuXu05j8IegSLAjgs-WKZPCkZ4tCeoUdZhbGqP2qSSPB5YIG0hvYl1q4qJbrozVyUh-vIzPXAIxMDGf9AIinQI6EU45OXeX');"></div>
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-primary transition-colors">PostgreSQL</h3>
+                        <p class="text-slate-600 dark:text-slate-400 leading-relaxed">Güçlü ve güvenilir açık kaynak veritabanları.</p>
+                    </div>
+                </div>
+                  <!-- Card 6 -->
+                <div class="group relative p-6 rounded-[2rem] bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-primary/30 dark:hover:border-primary/30 transition-all duration-300 hover:shadow-2xl hover:shadow-primary/10 hover:-translate-y-1 overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/5 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                     <div class="relative z-10">
+                        <div class="aspect-video w-full rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800 mb-6 shadow-md">
+                             <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBscKM_d6yovbO8ZTBZHoctKzpeUHpEhV_IA8YYDkteQzy-RWPGY0wVOtvfP8oijxKv9jAL8zINiUfu9NuupILLShxR07QrLWtfBAKPzakJ37xxxYuHAwkEPky4mxwm2RQkWmBA4rkAzzM0e1z8lfKfU-lxeQvCTqwqT371o0RPw5RccC0QU24TKZ2yiBc5ZHAJpiIEjZgrpaT-yVTu__1Y1DVjxFshMdSfcMyw37RL4Iog8MNY_483raBcHqLUpra7MLJGCO5OJg1S');"></div>
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-primary transition-colors">Enerji Sektörü Deneyimi</h3>
+                        <p class="text-slate-600 dark:text-slate-400 leading-relaxed">Sektöre özel, kanıtlanmış veri çözümleri.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <div class="rounded-[2.5rem] bg-slate-900 relative overflow-hidden p-8 md:p-16 flex flex-col md:flex-row items-center justify-between gap-10 text-center md:text-left shadow-2xl group">
+             <!-- Background Effects -->
+            <div class="absolute inset-0 bg-[url('https://lh3.googleusercontent.com/aida-public/AB6AXuBmn_a1L2uKqJgq5Yg-Q7bXW7hI4mE9cZk3vR8oT6jO5nFP2L1sA9wH4iV0yG8eX3dC7uM_bK5fR6tJ8nQ4lZ2wE1oY9pA3sD6gH5jK8mN7bV4xL9cZ3eW2yI1kU0oR4qP6nS8tV9jX2uB3')] bg-cover bg-center opacity-20 group-hover:scale-105 transition-transform duration-1000"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-blue-900/80 to-purple-900/80"></div>
+            
+             <div class="relative z-10 max-w-3xl space-y-4">
+                <h2 class="text-3xl md:text-5xl font-black text-white leading-tight">Projenizi Birlikte <br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400">Hayata Geçirelim</span></h2>
+                <p class="text-slate-300 text-xl font-medium">Veri odaklı hedeflerinize ulaşmak için uzman ekibimizle tanışın, geleceği bugünden tasarlayın.</p>
+            </div>
+            <div class="relative z-10">
+                 <a href="/contact" class="flex-shrink-0 inline-flex items-center justify-center h-14 px-10 rounded-xl bg-white text-slate-900 font-black text-lg transition-all hover:bg-blue-50 hover:scale-105 hover:shadow-xl hover:shadow-white/10">Bize Ulaşın</a>
+            </div>
+        </div>
+
+    </div>
+
+

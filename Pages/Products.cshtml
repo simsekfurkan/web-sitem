@@ -1,0 +1,192 @@
+﻿@page "/urunlerimiz"
+@{
+    Layout = "_RevizeLayout";
+    ViewData["Title"] = "Ürünlerimiz";
+}
+
+@* Hero Section *@
+<section class="relative w-full mb-16 lg:mb-24">
+    <div class="hero-wrapper relative w-full h-[500px] lg:h-[600px] overflow-hidden border-b border-slate-200 dark:border-white/5 bg-slate-900">
+         <div id="particles-js-products" class="absolute inset-0 z-20 pointer-events-none mix-blend-screen"></div>
+        <div class="hero-slide active h-full w-full absolute inset-0 flex items-center justify-center text-center px-4">
+             <div class="hero-bg absolute inset-0 bg-cover bg-center z-0" style="background-image: linear-gradient(135deg, rgba(10,16,32,0.85), rgba(13,31,74,0.75)), url('https://images.unsplash.com/photo-1558494949-efdeb6bf80c1?auto=format&fit=crop&w=1600&q=80');"></div>
+             <div class="hero-content relative z-10 max-w-5xl mx-auto space-y-6 md:space-y-8">
+                <span class="inline-block py-1.5 px-4 rounded-full bg-blue-500/20 text-blue-200 text-xs md:text-sm font-bold tracking-wider uppercase backdrop-blur-sm border border-blue-500/30">Ürünlerimiz</span>
+                <h1 class="text-4xl sm:text-5xl md:text-7xl font-black text-white leading-[1.1] tracking-tight">Güçlü ve<br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400 animate-text-shimmer">Modern Çözümler</span></h1>
+                <p class="text-slate-300 text-lg md:text-2xl font-medium max-w-3xl mx-auto leading-relaxed">Veri potansiyelinizi ortaya çıkaran ölçeklenebilir altyapılar.</p>
+             </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <script>
+        if(window.particlesJS) {
+            particlesJS('particles-js-products', {
+              "particles": { "number": { "value": 30, "density": { "enable": true, "value_area": 800 } }, "color": { "value": "#ffffff" }, "shape": { "type": "circle" }, "opacity": { "value": 0.2, "random": false }, "size": { "value": 2, "random": false }, "line_linked": { "enable": true, "distance": 150, "color": "#ffffff", "opacity": 0.1, "width": 1 }, "move": { "enable": true, "speed": 0.4, "direction": "right", "random": false, "straight": false, "out_mode": "out", "bounce": false } },
+              "interactivity": { "detect_on": "canvas", "events": { "onhover": { "enable": false }, "onclick": { "enable": false }, "resize": true } },
+              "retina_detect": true
+            });
+        }
+    </script>
+}
+
+<div class="px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+    <div class="flex flex-col max-w-7xl mx-auto gap-12 sm:gap-16">
+
+        <!-- Product Sections Container -->
+        <div class="flex flex-col gap-16">
+            <!-- FeatureSection 1: Hawk-ETL -->
+            <div class="flex flex-col gap-10">
+                <div class="flex flex-col gap-6">
+                    <div class="flex flex-col gap-4">
+                        <h2 class="text-slate-900 dark:text-white tracking-tight text-3xl font-bold leading-tight max-w-[720px]">Hawk-ETL</h2>
+                        <p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-relaxed max-w-[720px]">Özelleştirilmiş ETL yetenekleri, yüksek performans ve esneklik sunan veri işleme çözümümüz. Verilerinizi istediğiniz formata dönüştürerek iş akışlarınızı optimize edin.</p>
+                    </div>
+                    <button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] w-fit hover:bg-primary/90 transition-colors">
+                        <span class="truncate">Detaylı İncele</span>
+                    </button>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="flex flex-col gap-3 p-4 border border-slate-200 dark:border-slate-800 rounded-lg bg-white dark:bg-slate-900/50 hover:shadow-md transition-shadow">
+                        <div class="w-full bg-slate-100 dark:bg-slate-800 bg-center bg-no-repeat aspect-video bg-cover rounded-md block" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCx0PP8f-GQQrSzVRDiOnMME0V44z20p7y3RCiqbIvySRTFq19zKOcOO1ukIpVo_fIPJWu4AWv7aka_F4a319EgeiYhX-lFwl0M37VQnTr9NYv0YrBc64vVMhJO2d4WYtp_geEEBbFRKoVwi13r7-e8hbxSxmdT8xbo8oENm0DOQ45_-uifrBlWZTaOKNKjlOcXppAPxTh5tSEAOQzn83uF5IAleRd-yAEz0_Tnc_LBFvVudXeq4nDLE29e1hcFv620xjnastkBfcwb');"></div>
+                        <div>
+                            <p class="text-slate-900 dark:text-white text-base font-medium leading-normal">Yüksek Performans</p>
+                            <p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Büyük veri setlerini hızla işleyin.</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-3 p-4 border border-slate-200 dark:border-slate-800 rounded-lg bg-white dark:bg-slate-900/50 hover:shadow-md transition-shadow">
+                        <div class="w-full bg-slate-100 dark:bg-slate-800 bg-center bg-no-repeat aspect-video bg-cover rounded-md block" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBV5NswzPrOTC53STbGGTGcjNZEkflhcXiFDg4L4Upz7YuBn3GbUfHsJ2OPu5bMEHN9LzfpXTFIf5RUgkQNdjBcbCvfpo-HuzPGz44U-3rs03xvn0iuYv83s79O954yZHy69a7_VVPEd4VR4Y52uWWeV3For0n6heu8qNNDVghcJL9YVUB4QzsmGAHhAo_oWy2zWGa60l0Ftzd9mcPt7GoNPgVcMh5dktSGqihdeG6YRA2AKi88uxBFafOC5IaRyQbE2YRCjHc61ha5');"></div>
+                        <div>
+                            <p class="text-slate-900 dark:text-white text-base font-medium leading-normal">Esnek Yapı</p>
+                            <p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Farklı veri kaynaklarına kolayca entegre olun.</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-3 p-4 border border-slate-200 dark:border-slate-800 rounded-lg bg-white dark:bg-slate-900/50 hover:shadow-md transition-shadow">
+                        <div class="w-full bg-slate-100 dark:bg-slate-800 bg-center bg-no-repeat aspect-video bg-cover rounded-md block" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDx3-yQ7riNnl5zUZaAqAp9ADl0FIhW_bBMKI-agpkm0e0B3gF5DMogoCr2yGZGNfoIW6z-NwKZLbYXSD4EbhwLCwdQOVOWYqPCSIM2fGa3RxxqBz5hckr6GIJTWdqOLRhq4pokg6PC3seMdNdfXbg_qHqI7VPN2izxpRxS8Ka3iEzAR91nWD7eByevqCinYxRL_4IDx0unXBxflbPrr5heR14_LgigA2r8nxJhXJvboSKmC5quwwvfQqQkcl8Ow5ttWAylWsUNxFFC');"></div>
+                        <div>
+                            <p class="text-slate-900 dark:text-white text-base font-medium leading-normal">Güvenilir Veri İşleme</p>
+                            <p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Veri bütünlüğünü ve doğruluğunu sağlayın.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-200 dark:border-slate-800"></div>
+
+            <!-- FeatureSection 2: Reporting -->
+            <div class="flex flex-col gap-10">
+                <div class="flex flex-col gap-6">
+                    <div class="flex flex-col gap-4">
+                        <h2 class="text-slate-900 dark:text-white tracking-tight text-3xl font-bold leading-tight max-w-[720px]">Raporlama Çözümü (Apache Superset Tabanlı)</h2>
+                        <p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-relaxed max-w-[720px]">Veri görselleştirme, iş zekası ve kullanıcı dostu raporlama ile verilerinizden anlamlı içgörüler elde edin. Karar alma süreçlerinizi güçlendirin.</p>
+                    </div>
+                    <button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] w-fit hover:bg-primary/90 transition-colors">
+                        <span class="truncate">Detaylı İncele</span>
+                    </button>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="flex flex-col gap-3 p-4 border border-slate-200 dark:border-slate-800 rounded-lg bg-white dark:bg-slate-900/50 hover:shadow-md transition-shadow">
+                        <div class="w-full bg-slate-100 dark:bg-slate-800 bg-center bg-no-repeat aspect-video bg-cover rounded-md block" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBg4tC4HsQ_YhRDru8PGusCLNNWW1fFuADSuqNskBMIz6yTxmnD6Z5cJDw0Cq-R2Wmth-GB8mMdoPy5VB96ig-8oobhsCe6YmyamNDexzaYVcGGy2DQqB6c-4jz0ttX0P-uF-T1DYRHEYz7gBlr3pE2W9FgN9Ql7IUNusDav4DjpfsXY-DE89o6YKjCVVH8WR4DHB3iyuj5vJ_pA6k30u2WYcQDp9_crZKNX-IYUSaXt1W4ipQrPvvtiQR_LPXbwdU1oEZV-4E1MhBo');"></div>
+                        <div>
+                            <p class="text-slate-900 dark:text-white text-base font-medium leading-normal">İnteraktif Panolar</p>
+                            <p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Verilerinizi dinamik panolarla keşfedin.</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-3 p-4 border border-slate-200 dark:border-slate-800 rounded-lg bg-white dark:bg-slate-900/50 hover:shadow-md transition-shadow">
+                        <div class="w-full bg-slate-100 dark:bg-slate-800 bg-center bg-no-repeat aspect-video bg-cover rounded-md block" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDJ-FR66CevQ7XRUUwqKA-KwySUl0RXi_kEHG9VmXQkRWto-oi54ze0JhQFCH_-V41QWpXRENCF1hob4_2WGt1YY5OixeBCVW6f-KlNMVn_iYGxx7nFlFx-DKaMmPrGiYUgw0dR8SmpxpyAxvmdnZFg5TB4d1Vhc6_ZB_HUu0hObXf4uLezxrKQcIdd1KpbVz8CBFoDsLsmZDeS7SxIuO3owqhe0A_vqGB3nvrYCh6UZxqW54AwknTgzCgW5-GCPRSuOq_EAatWRMZk');"></div>
+                        <div>
+                            <p class="text-slate-900 dark:text-white text-base font-medium leading-normal">Gelişmiş Görselleştirme</p>
+                            <p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Çeşitli grafik ve haritalarla analiz yapın.</p>
+                        </div>
+                    </div>
+                     <div class="flex flex-col gap-3 p-4 border border-slate-200 dark:border-slate-800 rounded-lg bg-white dark:bg-slate-900/50 hover:shadow-md transition-shadow">
+                        <div class="w-full bg-slate-100 dark:bg-slate-800 bg-center bg-no-repeat aspect-video bg-cover rounded-md block" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBu_BW-uM2-LHuyOPLlybPfdTL1LOzCFSQdTfkkS97Bb-rWEMc9Fm2nM28qvzY3zb6ji3cWjUwD3-KC7mUV04MVys9GfZawSqHDRr4oczKy5vo9BvbHjKf2XHuYoQ8jT8t8GMwtM-fS2y66x0nKBTtzyoC98C1BSqGAiEEx3WbDp7qVGzeeuebXZb9sVgaNkN0bMVLJ7D2xtlESmANI-NjxsreSRUJ7yR5iVzDAq5p9lW7fHprD1HnsBixq-Q-L-79SLQL8kxWClLz0');"></div>
+                        <div>
+                            <p class="text-slate-900 dark:text-white text-base font-medium leading-normal">Kolay Kullanım</p>
+                            <p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Teknik bilgi gerektirmeyen arayüz.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-200 dark:border-slate-800"></div>
+
+             <!-- FeatureSection 3: Airflow -->
+            <div class="flex flex-col gap-10">
+                <div class="flex flex-col gap-6">
+                    <div class="flex flex-col gap-4">
+                        <h2 class="text-slate-900 dark:text-white tracking-tight text-3xl font-bold leading-tight max-w-[720px]">Apache Airflow Yönetim Platformu</h2>
+                        <p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-relaxed max-w-[720px]">İş akışı otomasyonu, orkestrasyon ve merkezi yönetim ile veri süreçlerinizi kolayca yönetin ve izleyin. Verimliliği artırın ve operasyonel yükü azaltın.</p>
+                    </div>
+                    <button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] w-fit hover:bg-primary/90 transition-colors">
+                        <span class="truncate">Detaylı İncele</span>
+                    </button>
+                </div>
+                <!-- ... similar grid ... -->
+                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="flex flex-col gap-3 p-4 border border-slate-200 dark:border-slate-800 rounded-lg bg-white dark:bg-slate-900/50 hover:shadow-md transition-shadow">
+                        <div class="w-full bg-slate-100 dark:bg-slate-800 bg-center bg-no-repeat aspect-video bg-cover rounded-md block" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAXJD7lcmmfxHGti35MvaxK_wZ_L1SxZXuHpc9C-56O1-5kTt_B-ulXdoNpNSYMOwA4mXtmnDubk5MgSesygTecZXwWZtgsRVJYo_hXvZjAQD9SzoOyIdx5MyyNAPOkRVLOu9_hRVIFlsYlI2ZMccFDshXDHiV4MGRhuRoaWHLRLpAT_wOaBTLUFt6lA7q_0acgt_1gaLTqClhAiobbqprtuPOwXYMrthBF8CBP8JfC9u0MKBu2Jf0cBvlGd8x_WpmsX3ahfZkEDUn2');"></div>
+                        <div>
+                            <p class="text-slate-900 dark:text-white text-base font-medium leading-normal">Merkezi Yönetim</p>
+                            <p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Tüm veri akışlarınızı tek bir yerden yönetin.</p>
+                        </div>
+                    </div>
+                     <div class="flex flex-col gap-3 p-4 border border-slate-200 dark:border-slate-800 rounded-lg bg-white dark:bg-slate-900/50 hover:shadow-md transition-shadow">
+                        <div class="w-full bg-slate-100 dark:bg-slate-800 bg-center bg-no-repeat aspect-video bg-cover rounded-md block" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAlv_sHJ-WvEFEqAW0iTfY8BlnLa_sSN2IQg55qnpjtvOWpLP6cvJkvyvyJgQajN74Ls9ubqbAPAvdOeBaMzErMibsAOdmFkrvw6g_C3U3zInE9ormHzGf4DxK148dbFGPXsyno3HhU15EsSueyPrEMCDf6D3sLryW-4E8SBkRK5dkJ1Yu9OC9f9X-QJpf4h4DhXc3JaRfZ1PYPhoaXV62QQDoNYckRHoNnFju0h9_Y42PvXUXgfMbBJZZgl3SMa4A1sSp7d-tnN1lT');"></div>
+                        <div>
+                            <p class="text-slate-900 dark:text-white text-base font-medium leading-normal">Otomatik İş Akışları</p>
+                            <p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Karmaşık görevleri otomatikleştirin.</p>
+                        </div>
+                    </div>
+                     <div class="flex flex-col gap-3 p-4 border border-slate-200 dark:border-slate-800 rounded-lg bg-white dark:bg-slate-900/50 hover:shadow-md transition-shadow">
+                        <div class="w-full bg-slate-100 dark:bg-slate-800 bg-center bg-no-repeat aspect-video bg-cover rounded-md block" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAgDI4ql8qPY7zoUmK8OT2WTFKbNg8-S7vubBS2Z4gO5M84QVjhjmMv8z8e88bXDHoLVbEG6T5WbdGISaboLPWF8OtP7e_HcIeNiN7aYNHz1UKktzLVMyPoiUHR-EFhBCUM2rI-sf4qXh7QTnEHoIuYVR7vyLbKu-gNlGLWbgJr-Wd15fNZhIjPPS2vUYpBY7GbSnVjS12nrKefIsWHB48SAZQY8L6eTt5fKPMK2fnnm41huBNcPC3OzItI41w-6BHQJdprOwJxdSSi');"></div>
+                        <div>
+                            <p class="text-slate-900 dark:text-white text-base font-medium leading-normal">Detaylı İzleme</p>
+                            <p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">İş akışlarınızın durumunu anlık olarak takip edin.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-200 dark:border-slate-800"></div>
+
+             <!-- FeatureSection 4: Kafka & Debezium -->
+            <div class="flex flex-col gap-10">
+                <div class="flex flex-col gap-6">
+                    <div class="flex flex-col gap-4">
+                        <h2 class="text-slate-900 dark:text-white tracking-tight text-3xl font-bold leading-tight max-w-[720px]">Kafka &amp; Debezium CDC Platformu</h2>
+                         <p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-relaxed max-w-[720px]">Değişiklik Veri Yakalama (CDC) ile veritabanı değişikliklerini gerçek zamanlı olarak yakalayın ve olay odaklı mimariler için güvenilir bir akış platformu oluşturun.</p>
+                    </div>
+                     <button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] w-fit hover:bg-primary/90 transition-colors">
+                        <span class="truncate">Detaylı İncele</span>
+                    </button>
+                </div>
+                <!-- ... similar grid ... -->
+                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="flex flex-col gap-3 p-4 border border-slate-200 dark:border-slate-800 rounded-lg bg-white dark:bg-slate-900/50 hover:shadow-md transition-shadow">
+                        <div class="w-full bg-slate-100 dark:bg-slate-800 bg-center bg-no-repeat aspect-video bg-cover rounded-md block" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBZ0w8pLvAtYaQM9HQ3ZURBzBXM5sBWSnkGgMZXGv0UzsnPcrCR-TJMctILyJsBEmfzPk-5SG9Z5Q_B9STdm3Q6GaJ3gz3kTURWe2Vg6X0YfZ63FQ32R3rysiKg47rZmrPhDerL6gFp2RL4co0sxU3bc0ocGlmAdIejpCWMte2OkHSTGtLxU0BxZQFV_vc0-Cs9s0ya4cCTRXeTu6apOTQsi1ZsIi7MGFMCx5Hf76kRo6l_qCOCtKG9zzG2pL7uZqCRAHK0DJRjsdPJ');"></div>
+                        <div>
+                            <p class="text-slate-900 dark:text-white text-base font-medium leading-normal">Gerçek Zamanlı Veri Yakalama</p>
+                            <p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Veritabanı değişikliklerini anında yakalayın.</p>
+                        </div>
+                    </div>
+                     <div class="flex flex-col gap-3 p-4 border border-slate-200 dark:border-slate-800 rounded-lg bg-white dark:bg-slate-900/50 hover:shadow-md transition-shadow">
+                        <div class="w-full bg-slate-100 dark:bg-slate-800 bg-center bg-no-repeat aspect-video bg-cover rounded-md block" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBz9-6uy47b8WYjWW_0ForaoiAQjgCe8Xs0jnLCLfYsD7u1Gk2BFWnNX6zb9iLWqeUEjTLkh5k-E5imOb5as3xQKEqZOnV9Bcxf4OFPzgl05O87S3vIrUHsC-Vt4LQwQR0k7UxbADPwfzTHSf9eWu03m6t6Mb00MiqruJlvsxiV3o99pUBDL4dlTx8KL64Y2emeqQrON0RdO0R8gnhNivaXTSI_OoIHLSmHJgUrNs5Y6j8DFnW3S2JD9VnTEEqNVfyJO_XNNcfeoAL8');"></div>
+                        <div>
+                            <p class="text-slate-900 dark:text-white text-base font-medium leading-normal">Olay Odaklı Mimari</p>
+                            <p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Mikroservisler ve uygulamalar için temel oluşturun.</p>
+                        </div>
+                    </div>
+                     <div class="flex flex-col gap-3 p-4 border border-slate-200 dark:border-slate-800 rounded-lg bg-white dark:bg-slate-900/50 hover:shadow-md transition-shadow">
+                        <div class="w-full bg-slate-100 dark:bg-slate-800 bg-center bg-no-repeat aspect-video bg-cover rounded-md block" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAhacbMI5Yto4jBMl2sSAyLM9EH8pofzVcFWzPo116KHTM52U33zNr0N4VlCwJuakv8tk6rnQLh9M4jMltadqS29vk7izVnnl-AaySCffC5XjpkFacamEj_GI_VTabuvMy_SvlgreZjIBmuvtkSnBFwShb6R1tyVNOEM_U4hxxqBGQbii2jT6dVCG5BKBLNXto2iQE4mRjA1PopaG778vsiMOgM-ulMIrbt64pi4IGE0HM3FDvOZOR7n_FzqVgGpirhpEr7b1yQIE3X');"></div>
+                        <div>
+                            <p class="text-slate-900 dark:text-white text-base font-medium leading-normal">Yüksek Güvenilirlik</p>
+                            <p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Ölçeklenebilir ve hataya dayanıklı altyapı.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

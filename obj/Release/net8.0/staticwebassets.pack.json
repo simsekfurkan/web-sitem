@@ -1,0 +1,129 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\.gitkeep",
+      "PackagePath": "staticwebassets\\.gitkeep"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\airflow.png",
+      "PackagePath": "staticwebassets\\airflow.png"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\arka-plan.mp4",
+      "PackagePath": "staticwebassets\\arka-plan.mp4"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\bianalytics-logo.svg",
+      "PackagePath": "staticwebassets\\bianalytics-logo.svg"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\hawketl.png",
+      "PackagePath": "staticwebassets\\hawketl.png"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\kafka.png",
+      "PackagePath": "staticwebassets\\kafka.png"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\logo\\airflow.png",
+      "PackagePath": "staticwebassets\\logo\\airflow.png"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\logo\\hawketl.png",
+      "PackagePath": "staticwebassets\\logo\\hawketl.png"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\logo\\ilkfoto.png",
+      "PackagePath": "staticwebassets\\logo\\ilkfoto.png"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\logo\\kafka.png",
+      "PackagePath": "staticwebassets\\logo\\kafka.png"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\logo\\logosuperset.png",
+      "PackagePath": "staticwebassets\\logo\\logosuperset.png"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\logo\\raporlama logo.png",
+      "PackagePath": "staticwebassets\\logo\\raporlama logo.png"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\logo\\raporlama.png",
+      "PackagePath": "staticwebassets\\logo\\raporlama.png"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\logo\\sitelogo.png",
+      "PackagePath": "staticwebassets\\logo\\sitelogo.png"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\logo\\superset.png",
+      "PackagePath": "staticwebassets\\logo\\superset.png"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\menu.mp4",
+      "PackagePath": "staticwebassets\\menu.mp4"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\menu2.mp4",
+      "PackagePath": "staticwebassets\\menu2.mp4"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\menu3.mp4",
+      "PackagePath": "staticwebassets\\menu3.mp4"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\platform-logo.png",
+      "PackagePath": "staticwebassets\\platform-logo.png"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\sitelogo.png",
+      "PackagePath": "staticwebassets\\sitelogo.png"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\templates\\about.html",
+      "PackagePath": "staticwebassets\\templates\\about.html"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\templates\\blog.html",
+      "PackagePath": "staticwebassets\\templates\\blog.html"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\templates\\contact.html",
+      "PackagePath": "staticwebassets\\templates\\contact.html"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\templates\\index.html",
+      "PackagePath": "staticwebassets\\templates\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\templates\\products.html",
+      "PackagePath": "staticwebassets\\templates\\products.html"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\templates\\sectors.html",
+      "PackagePath": "staticwebassets\\templates\\sectors.html"
+    },
+    {
+      "Id": "C:\\Users\\Furkan\\Desktop\\antisite\\web_sitem_version_1.2_yayın\\wwwroot\\templates\\solutions.html",
+      "PackagePath": "staticwebassets\\templates\\solutions.html"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.Sitem.Web.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.build.Sitem.Web.props",
+      "PackagePath": "build\\Sitem.Web.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Sitem.Web.props",
+      "PackagePath": "buildMultiTargeting\\Sitem.Web.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.buildTransitive.Sitem.Web.props",
+      "PackagePath": "buildTransitive\\Sitem.Web.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
